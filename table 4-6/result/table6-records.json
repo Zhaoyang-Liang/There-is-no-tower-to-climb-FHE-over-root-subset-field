@@ -1,0 +1,77 @@
+{
+  "provenance": "Archived first-bootstrap F2 replay. Same inputs, keys and public weights.",
+  "baseline": {
+    "jobs": 1,
+    "threads": 2,
+    "compute_s": 3871.7512493506074,
+    "program_s": 3924.108037913218,
+    "cpu_s": 7486.3764749540005,
+    "peak_rss_gib": 27.723533630371094
+  },
+  "optimized_workers": [
+    {
+      "labels": [
+        0,
+        1
+      ],
+      "threads": 4,
+      "start": 1797112880.4994357,
+      "compute_start": 1797112932.8059254,
+      "compute_end": 1797113565.396234,
+      "end": 1797113567.761324,
+      "cpu_s": 2173.479745856,
+      "peak_rss_bytes": 13612531712
+    },
+    {
+      "labels": [
+        2,
+        3
+      ],
+      "threads": 4,
+      "start": 1797112880.4229114,
+      "compute_start": 1797112930.8437955,
+      "compute_end": 1797113592.4068854,
+      "end": 1797113593.2926683,
+      "cpu_s": 2277.436867721,
+      "peak_rss_bytes": 16401948672
+    },
+    {
+      "labels": [
+        4,
+        5
+      ],
+      "threads": 4,
+      "start": 1797112881.413787,
+      "compute_start": 1797112934.4195166,
+      "compute_end": 1797113590.3445284,
+      "end": 1797113593.72769,
+      "cpu_s": 2261.361237124,
+      "peak_rss_bytes": 13723856896
+    },
+    {
+      "labels": [
+        6
+      ],
+      "threads": 4,
+      "start": 1797112880.9417953,
+      "compute_start": 1797112947.750842,
+      "compute_end": 1797113713.5400617,
+      "end": 1797113714.1338978,
+      "cpu_s": 2553.972363502,
+      "peak_rss_bytes": 12979601408
+    },
+    {
+      "labels": [
+        7
+      ],
+      "threads": 4,
+      "start": 1797112880.9412568,
+      "compute_start": 1797112936.9111168,
+      "compute_end": 1797113710.0763092,
+      "end": 1797113712.2946117,
+      "cpu_s": 2095.199964925,
+      "peak_rss_bytes": 12987760640
+    }
+  ],
+  "matched_coefficients": 666624
+}

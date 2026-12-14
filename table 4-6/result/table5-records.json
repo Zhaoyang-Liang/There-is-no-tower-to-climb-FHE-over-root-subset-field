@@ -1,0 +1,40 @@
+{
+  "provenance": "Archived diagnostic aggregates; not per-slot samples.",
+  "seed": 102,
+  "m": 64,
+  "k": 3,
+  "N": 41664,
+  "S": 3052,
+  "rows": [
+    {
+      "name": "Bootstrap 1 local",
+      "maximum": 0.0008506403182554291,
+      "rms": 0.0002831170463915161
+    },
+    {
+      "name": "Bootstrap 1 total",
+      "maximum": 0.0008500171409522125,
+      "rms": 0.00028311480086241675
+    },
+    {
+      "name": "Square/add local",
+      "maximum": 3.610425464714295e-08,
+      "rms": 6.5928666510469e-09
+    },
+    {
+      "name": "Square/add total",
+      "maximum": 0.0007206866347213505,
+      "rms": 0.00024017336889143828
+    },
+    {
+      "name": "Bootstrap 2 local",
+      "maximum": 0.0006639900771917934,
+      "rms": 0.00021879923480624868
+    },
+    {
+      "name": "Bootstrap 2 total",
+      "maximum": 0.0009483098240632082,
+      "rms": 0.0003249444379269463
+    }
+  ]
+}

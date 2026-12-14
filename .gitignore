@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+.build-cache/
+.venv/
+work/
+runs/
+*.partial*
