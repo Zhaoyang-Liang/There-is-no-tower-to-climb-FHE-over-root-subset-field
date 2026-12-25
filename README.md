@@ -23,3 +23,7 @@ bash common/scripts/run_all.sh quick
 # Run each configuration ten times with seeds 1–10 and summarize the results.
 bash common/scripts/run_all.sh full
 ```
+
+---
+
+The technical details in the ePrint paper currently lag behind the implementation, and we are updating the paper accordingly.
