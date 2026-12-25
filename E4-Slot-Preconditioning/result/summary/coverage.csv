@@ -1,0 +1,5 @@
+batch,profile,committed,outstanding
+allocation,rs_cut,10,
+allocation,rs_uniform,10,
+allocation,rs_equal,10,
+allocation,rs_round,10,

@@ -1,0 +1,1 @@
+[{"phase":"stage","peak_anon_bytes":10211328,"wall_s":0.20514669599651825,"cpu_s":0.11245999999999999,"exit":0},{"phase":"keys","peak_anon_bytes":171466752,"wall_s":1.0063731640038895,"cpu_s":1.141001,"exit":0},{"phase":"run","peak_anon_bytes":538963968,"wall_s":4.015707900005509,"cpu_s":5.529043,"exit":0}]

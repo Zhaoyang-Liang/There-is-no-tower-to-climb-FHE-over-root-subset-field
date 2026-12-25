@@ -1,0 +1,22 @@
+{
+  "mixed": "mixed",
+  "batch74": "batch74",
+  "compound74": "compound74",
+  "next/mat48": "next/mat48",
+  "next/bunch37": "next/bunch37",
+  "next/one35flow": "next/one35flow",
+  "next/one35batch": "next/one35batch",
+  "next/split": "next/split",
+  "next/diags": "next/diags",
+  "next/batch": "next/batch",
+  "next/plus": "next/joined_drop",
+  "next/rawmap": "next/raw_words",
+  "next/fast10/widebatch": "next/fast10/widebatch",
+  "next/fast10/digits": "next/fast10/digits",
+  "next/fast10/libdiagonal": "next/fast10/diagonal",
+  "next/fast10/liboutwords": "next/fast10/outwords",
+  "next/en": "next/entry_rns",
+  "next/lift_words": "next/lift_words",
+  "next/quotient": "next/quotient",
+  "next/fast60": "next/fast60"
+}

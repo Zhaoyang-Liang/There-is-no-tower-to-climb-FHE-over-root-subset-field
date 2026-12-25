@@ -1,12 +1,25 @@
-# Paper experiments
+# FHE over root subset field and CKKS experiments
 
-| Folder | Contents |
-| --- | --- |
-| `table 3` | Parameters and slot selection |
-| `table 4-6` | Two bootstraps, precision measurements and F2 comparison |
+Each experiment contains `code/` and `result/`. Shared code are included in `common/`.
 
-Each folder contains independent `code/` and `result/` directories. Run commands from `code/`; see its README.
+| ID | Experiment | Results |
+|---|---|---|
+| E1 | Bootstrapping and parameters | [performance.csv](E1-Bootstrapping/result/summary/performance.csv) |
+| E2 | Client and homomorphic operations | [basic_means.csv](E2-Basic-Operations/result/summary/basic_means.csv) |
+| E3 | Engineering ablation | [ablation_means.csv](E3-Engineering-Ablation/result/summary/ablation_means.csv) |
+| E4 | Slot selection and preconditioning | [allocation_means.csv](E4-Slot-Preconditioning/result/summary/allocation_means.csv) |
 
-`result/` contains the paper's recorded measurements. Small-parameter runs have been tested; the full experiment has not been rerun after packaging.
+See the [reproduction guide](REPRODUCTION.md) for setup and usage.
 
-The reported elapsed time includes scheduling and startup overhead between separate tasks on a compute cluster. Running the workflow continuously with comparable parallel resources may reduce this overhead and the total elapsed time.
+Choose the command that matches your goal.
+
+```bash
+# Rebuild and check the archived CSVs without rerunning experiments.
+bash common/scripts/verify_all.sh
+
+# Run each configuration once with seed 1 to check the full workflow.
+bash common/scripts/run_all.sh quick
+
+# Run each configuration ten times with seeds 1–10 and summarize the results.
+bash common/scripts/run_all.sh full
+```

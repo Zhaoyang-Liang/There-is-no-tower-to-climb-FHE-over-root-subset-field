@@ -1,0 +1,5 @@
+batch,profile,committed,outstanding
+ablation,rs_digits,10,
+ablation,rs_diagonal,10,
+ablation,rs_moves,10,
+ablation,rs_weights,10,

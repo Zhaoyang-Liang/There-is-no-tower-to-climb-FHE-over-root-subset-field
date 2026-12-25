@@ -1,0 +1,1 @@
+{"hash":"id-4","count":32412,"costs":{"messages":{"wall_s":0.02318570899660699,"cpu_s":0.02079284599999999,"major_faults":2,"in_blocks":384,"out_blocks":0},"write_vector":{"wall_s":0.00039925400051288307,"cpu_s":0.000399856000000004,"major_faults":0,"in_blocks":0,"out_blocks":1016}}}

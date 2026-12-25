@@ -1,0 +1,1 @@
+{"Name":"fit16","LogN":16,"N":65536,"LogSlots":15,"ResidualLogQ":162.00020912405947,"LogQ":983.0001943335511,"LogP":182.99999999999926,"LogQP":1166.0001943335503,"OutputLevel":3,"QBits":[60,34,34,34,39,39,39,60,60,60,60,60,60,60,60,56,56,56,56],"PBits":[61,61,61],"LogScale":34,"MainWeight":128,"EphemeralWeight":0,"GaloisKeys":49,"EstimateEVKBytes":8396996608}

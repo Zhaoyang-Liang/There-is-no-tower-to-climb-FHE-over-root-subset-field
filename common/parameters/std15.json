@@ -1,0 +1,1 @@
+{"Name":"std15","LogN":15,"N":32768,"LogSlots":14,"ResidualLogQ":100.00000000815618,"LogQ":750.00000001099,"LogP":110.00000000007086,"LogQP":860.0000000110608,"OutputLevel":1,"QBits":[54,46,60,54,54,54,54,54,54,54,54,54,52,52],"PBits":[55,55],"LogScale":46,"MainWeight":128,"EphemeralWeight":0,"GaloisKeys":54,"EstimateEVKBytes":3347054592}
