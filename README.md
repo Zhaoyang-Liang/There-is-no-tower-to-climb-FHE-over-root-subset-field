@@ -9,6 +9,8 @@ Each experiment contains `code/` and `result/`. Shared code are included in `com
 | E3 | Engineering ablation | [ablation_means.csv](E3-Engineering-Ablation/result/summary/ablation_means.csv) |
 | E4 | Slot selection and preconditioning | [allocation_means.csv](E4-Slot-Preconditioning/result/summary/allocation_means.csv) |
 
+[E5](E5-Numerical-Verification/) verifies the numerical bounds and error measurements in Appendices C, G and H.
+
 See the [reproduction guide](REPRODUCTION.md) for setup and usage.
 
 Choose the command that matches your goal.
