@@ -33,3 +33,5 @@ bash common/scripts/run_all.sh quick
 # Run each configuration ten times with seeds 1–10 and summarize the results.
 bash common/scripts/run_all.sh full
 ```
+
+See [parameter readme](parameter-security-bits-result/README.md) for the estimated security levels (in bits) of our scheme’s parameter sets. (It also contains extensive results beyond those reported in the paper.)
