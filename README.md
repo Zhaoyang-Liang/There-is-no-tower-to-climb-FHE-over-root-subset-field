@@ -1,5 +1,12 @@
 # FHE over root subset field and CKKS experiments
 
+> [!IMPORTANT]
+> **Latest version of our paper (December 29, 2026)**
+>
+> [**Beyond the Cyclotomic Closure: Approximate Fully Homomorphic Encryption over Root-Subset Fields (PDF)**](./12-29-The%20latest%20paper.pdf)
+>
+> We posted this revision on GitHub because the IACR Cryptology ePrint Archive was temporarily unavailable.
+
 Each experiment contains `code/` and `result/`. Shared code are included in `common/`.
 
 | ID | Experiment | Results |
@@ -25,7 +32,3 @@ bash common/scripts/run_all.sh quick
 # Run each configuration ten times with seeds 1–10 and summarize the results.
 bash common/scripts/run_all.sh full
 ```
-
----
-
-The technical details in the ePrint paper currently lag behind the implementation, and we are updating the paper accordingly.
