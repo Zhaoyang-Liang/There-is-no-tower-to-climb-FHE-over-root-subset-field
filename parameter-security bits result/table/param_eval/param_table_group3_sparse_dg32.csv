@@ -1,0 +1,3 @@
+group,label,N,log10N,log2PQ,model,secret,error,primal_usvp_bits,dual_hybrid_bits,primal_bdd_bits,min_bits,binding_attack,elapsed_s
+3,III-CKKS-out10,65536,16.0,1705,classical,sparse_ternary_128,dg_3.2,130.99143058012461,131.96882159633444,130.9878486918525,130.9878486918525,primal_bdd,7.01
+3,III-RS-out10,64824,15.9842,1722,classical,sparse_ternary_128,dg_3.2,128.1992409311573,128.9558209326357,128.19726587689783,128.19726587689783,primal_bdd,6.26
