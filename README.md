@@ -36,6 +36,8 @@ bash common/scripts/run_all.sh full
 
 See [parameter readme](parameter-security-bits-result/README.md) for the estimated security levels (in bits) of our scheme’s parameter sets. (It also contains extensive results beyond those reported in the paper.)
 
+We have [formally verified 69 of the paper’s 71 numbered results in Lean 4](Formalization-Lean/), excluding only Theorems 1 and 2.
+
 ---
 
 This project is licensed under the [MIT License](LICENSE).
